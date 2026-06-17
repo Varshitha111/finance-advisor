@@ -2,7 +2,8 @@ import streamlit as st
 import requests
 import pandas as pd
 
-S_URL = "http://127.0.0.1:8000"
+# S_URL = "http://127.0.0.1:8000"
+S_URL ="https://finance-advisor-zt9d.onrender.com/"
 
 stock_tab, news_tab, invest_tab = st.tabs(
     [
